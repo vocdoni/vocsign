@@ -12,7 +12,7 @@ require (
 	golang.org/x/crypto v0.48.0
 	golang.org/x/exp/shiny v0.0.0-20260212183809-81e46e3db34a
 	golang.org/x/text v0.34.0
-	software.sslmate.com/src/go-pkcs12 v0.7.0
+	software.sslmate.com/src/go-pkcs12 v0.7.2
 )
 
 require (
