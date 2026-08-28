@@ -9,9 +9,9 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/miekg/pkcs11 v1.1.2
 	github.com/smallstep/pkcs7 v0.2.1
-	golang.org/x/crypto v0.48.0
+	golang.org/x/crypto v0.52.0
 	golang.org/x/exp/shiny v0.0.0-20260212183809-81e46e3db34a
-	golang.org/x/text v0.34.0
+	golang.org/x/text v0.37.0
 	software.sslmate.com/src/go-pkcs12 v0.7.0
 )
 
@@ -23,5 +23,5 @@ require (
 	github.com/pkg/errors v0.8.1 // indirect
 	golang.org/x/exp v0.0.0-20251023183803-a4bb9ffd2546 // indirect
 	golang.org/x/image v0.36.0 // indirect
-	golang.org/x/sys v0.41.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
 )
